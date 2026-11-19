@@ -1,0 +1,18 @@
+{
+  "access_provider_type": "cmcccloud",
+  "binary": "cmcccloud-dns.exe",
+  "capability": "dns",
+  "description": "DNS-01 via China Mobile ECloud DNS.",
+  "display_name_key": "plugin.cmcccloud-dns.name",
+  "icon": "cmcccloud.svg",
+  "min_core_version": "",
+  "protocol_version": 4,
+  "provider_type": "cmcccloud-dns",
+  "provider_aliases": [
+    "cmcccloud"
+  ],
+  "usages": [
+    "dns"
+  ],
+  "version": "0.2.3"
+}

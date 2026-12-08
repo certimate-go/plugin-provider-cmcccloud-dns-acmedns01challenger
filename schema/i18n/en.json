@@ -1,4 +1,11 @@
 {
   "plugin.cmcccloud-dns.name": "China Mobile ECloud - DNS",
-  "plugin.cmcccloud-dns.description": "DNS-01 via China Mobile ECloud DNS."
+  "plugin.cmcccloud-dns.description": "DNS-01 via China Mobile ECloud DNS.",
+  "plugin.cmcccloud-dns.access.name": "China Mobile ECloud",
+  "plugin.cmcccloud-dns.access.accessKeyId.label": "CMCC ECloud AccessKeyID",
+  "plugin.cmcccloud-dns.access.accessKeyId.placeholder": "Please enter CMCC ECloud AccessKeyID",
+  "plugin.cmcccloud-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://ecloud.10086.cn/op-help-center/doc/article/49739\" target=\"_blank\">https://ecloud.10086.cn/op-help-center/doc/article/49739</a>",
+  "plugin.cmcccloud-dns.access.accessKeySecret.label": "CMCC ECloud AccessKeySecret",
+  "plugin.cmcccloud-dns.access.accessKeySecret.placeholder": "Please enter CMCC ECloud AccessKeySecret",
+  "plugin.cmcccloud-dns.access.accessKeySecret.tooltip": "For more information, see <a href=\"https://ecloud.10086.cn/op-help-center/doc/article/49739\" target=\"_blank\">https://ecloud.10086.cn/op-help-center/doc/article/49739</a>"
 }

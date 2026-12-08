@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cmcccloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.cmcccloud-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.cmcccloud-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.cmcccloud-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "accessKeySecret",
+        "valueType": "secret",
+        "labelKey": "plugin.cmcccloud-dns.access.accessKeySecret.label",
+        "placeholderKey": "plugin.cmcccloud-dns.access.accessKeySecret.placeholder",
+        "tooltipKey": "plugin.cmcccloud-dns.access.accessKeySecret.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}
